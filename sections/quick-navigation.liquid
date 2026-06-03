@@ -1,0 +1,76 @@
+<section class="quick-nav">
+  <div class="quick-nav-grid">
+
+    <a href="/collections/all" class="nav-item">
+      <div class="nav-icon">🧭</div>
+      <span>Explore</span>
+    </a>
+
+    <a href="/pages/concern" class="nav-item">
+      <div class="nav-icon">🎯</div>
+      <span>Concern</span>
+    </a>
+
+    <a href="/collections" class="nav-item">
+      <div class="nav-icon">📂</div>
+      <span>Category</span>
+    </a>
+
+    <a href="/pages/ingredients" class="nav-item">
+      <div class="nav-icon">🧪</div>
+      <span>Ingredients</span>
+    </a>
+
+  </div>
+</section>
+
+<style>
+.quick-nav{
+  padding:16px;
+  background:#eaf7f4;
+}
+
+.quick-nav-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+}
+
+.nav-item{
+  text-align:center;
+  text-decoration:none;
+  color:#222;
+}
+
+.nav-icon{
+  width:50px;
+  height:50px;
+  margin:auto;
+  border-radius:12px;
+  background:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.nav-item span{
+  display:block;
+  margin-top:8px;
+  font-size:13px;
+  font-weight:500;
+}
+</style>
+
+{% schema %}
+{
+  "name":"Quick Navigation",
+  "settings":[],
+  "presets":[
+    {
+      "name":"Quick Navigation"
+    }
+  ]
+}
+{% endschema %}

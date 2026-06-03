@@ -1,0 +1,147 @@
+{% comment %}
+  File: sections/collections-circle.liquid
+  Displays each selected collection’s featured image in a circle,
+  falling back to an uploaded image if needed,
+  with optional title & link.
+{% endcomment %}
+
+<section class="collections-circle-section">
+  <div class="collections-grid">
+    {% for block in section.blocks %}
+      {% assign col = block.settings.collection %}
+      {% if col %}
+        {%- comment -%}
+          Determine image src:
+            • collection’s featured image if present
+            • else the “custom_image” upload
+        {%- endcomment -%}
+        {% if col.image %}
+          {% assign img_src = col.image.src | img_url: '400x400' %}
+        {% elsif block.settings.custom_image %}
+          {% assign img_src = block.settings.custom_image | img_url: '400x400' %}
+        {% else %}
+          {% assign img_src = '' %}
+        {% endif %}
+
+        {%- assign link_url = block.settings.custom_url | default: col.url -%}
+        {%- assign title_text = block.settings.title | default: col.title -%}
+
+        <div class="collection-circle-item">
+          <a href="{{ link_url }}">
+            {% if img_src != '' %}
+              <div class="collection-circle-image">
+                <img src="{{ img_src }}" alt="{{ title_text }}">
+              </div>
+            {% endif %}
+            <div class="collection-circle-title">{{ title_text }}</div>
+          </a>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+<style>
+  .collections-circle-section {
+    padding: 2rem 1rem;
+  }
+  .collections-grid {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  gap: 16px;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.collections-grid::-webkit-scrollbar {
+  display: none;
+}
+  .collection-circle-item {
+  flex: 0 0 auto;
+  text-align: center;
+  width: 120px;
+}
+  .collection-circle-image {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 8px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+  .collection-circle-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .collection-circle-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: #222;
+  line-height: 1.3;
+}
+  .collection-circle-item a {
+    text-decoration: none;
+  }
+  @media (min-width: 768px) {
+  .collections-grid {
+    justify-content: center;
+    overflow-x: visible;
+    flex-wrap: wrap;
+  }
+
+  .collection-circle-item {
+    width: 140px;
+  }
+
+  .collection-circle-image {
+    width: 120px;
+    height: 120px;
+  }
+}
+</style>
+
+{% schema %}
+{
+  "name": "Collections Circle",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "collection-block",
+      "name": "Collection Item",
+      "settings": [
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Choose Collection"
+        },
+        {
+          "type": "image_picker",
+          "id": "custom_image",
+          "label": "Fallback Image (optional)"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Override Title (optional)"
+        },
+        {
+          "type": "url",
+          "id": "custom_url",
+          "label": "Link URL (optional)"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 12,
+  "presets": [
+    {
+      "name": "Collections Circle",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

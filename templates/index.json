@@ -1,0 +1,704 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "17533618616e82fe52": {
+      "type": "apps",
+      "blocks": {
+        "k_video_slider_video_banner_svid_embedded_4LDydt": {
+          "type": "shopify://apps/k-sticky-video/blocks/svid-embedded/4d38bc8b-c9b9-4a70-bfff-70609b8fdc91",
+          "settings": {
+            "svid_embedded_id": ""
+          }
+        }
+      },
+      "block_order": [
+        "k_video_slider_video_banner_svid_embedded_4LDydt"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "quick_navigation_MqA3c9": {
+      "type": "quick-navigation",
+      "name": "Quick Navigation",
+      "settings": {}
+    },
+    "collection_circle_cWMrPr": {
+      "type": "collection-circle",
+      "blocks": {
+        "collection_block_xHcgbd": {
+          "type": "collection-block",
+          "settings": {
+            "collection": "hair-care",
+            "title": "",
+            "custom_url": ""
+          }
+        },
+        "collection_block_zh4wgR": {
+          "type": "collection-block",
+          "settings": {
+            "collection": "anti-aging",
+            "custom_image": "shopify://shop_images/Untitled_design_10.jpg",
+            "title": "",
+            "custom_url": ""
+          }
+        },
+        "collection_block_FAtPkb": {
+          "type": "collection-block",
+          "settings": {
+            "collection": "oliy-skin",
+            "title": "",
+            "custom_url": ""
+          }
+        },
+        "collection_block_tXmEzf": {
+          "type": "collection-block",
+          "settings": {
+            "collection": "skincare",
+            "title": "",
+            "custom_url": ""
+          }
+        },
+        "collection_block_dJYGkT": {
+          "type": "collection-block",
+          "settings": {
+            "collection": "facewash-cleansers",
+            "title": "",
+            "custom_url": ""
+          }
+        },
+        "collection_block_bKKJ9X": {
+          "type": "collection-block",
+          "settings": {
+            "collection": "moisturising",
+            "title": "",
+            "custom_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_block_xHcgbd",
+        "collection_block_zh4wgR",
+        "collection_block_FAtPkb",
+        "collection_block_tXmEzf",
+        "collection_block_dJYGkT",
+        "collection_block_bKKJ9X"
+      ],
+      "settings": {}
+    },
+    "fullwidth_banner_VwKFdV": {
+      "type": "fullwidth-banner",
+      "blocks": {
+        "slide_mX4D9x": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Skin_29.jpg",
+            "heading": "",
+            "heading_alignment": "center",
+            "heading_color": "#ffffff",
+            "button_link": "shopify://collections/moisturising",
+            "button_text": "",
+            "button_alignment": "center",
+            "button_bg_color": "#f4f2f2",
+            "button_text_color": "#ffffff"
+          }
+        },
+        "slide_nK6YNb": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Skin_25.jpg",
+            "heading": "Hydration that Lasts 24 Hours",
+            "heading_alignment": "left",
+            "heading_color": "#ffffff",
+            "button_link": "",
+            "button_text": "Learn More",
+            "button_alignment": "left",
+            "button_bg_color": "#0066cc",
+            "button_text_color": "#ffffff"
+          }
+        },
+        "slide_rtBR9X": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Skin_28.jpg",
+            "heading": "Get Sun Screen Lotion",
+            "heading_alignment": "right",
+            "heading_color": "#ffffff",
+            "button_link": "",
+            "button_text": "Learn More",
+            "button_alignment": "right",
+            "button_bg_color": "#7b07a3",
+            "button_text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "slide_mX4D9x",
+        "slide_nK6YNb",
+        "slide_rtBR9X"
+      ],
+      "name": "Fullwidth Slider",
+      "settings": {}
+    },
+    "featured-collection-0": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "face-wash",
+        "products_to_show": 4,
+        "title": "Best Seller",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": true,
+        "full_width": true,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "standard",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "featured_product_EeaApU": {
+      "type": "featured-product",
+      "blocks": {
+        "title_4eL6Yp": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_erEPK7": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_PnFnyT": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_mU7U8r": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_C6DY6L": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_BfpG7W": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "title_4eL6Yp",
+        "price_erEPK7",
+        "variant_picker_PnFnyT",
+        "quantity_selector_mU7U8r",
+        "buy_buttons_C6DY6L",
+        "share_BfpG7W"
+      ],
+      "settings": {
+        "product": "dr-awish-retinol-face-serum-hydrate-brighten-combat-aging-30ml",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1744632421e2db64cf": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "featured_collection_b6H3ig": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "skin-care",
+        "products_to_show": 4,
+        "title": "Best Seller",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": true,
+        "full_width": true,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "standard",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "174410648680a38184": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_banner_gkmrHq": {
+      "type": "image-banner",
+      "blocks": {
+        "buttons_KMw39C": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop Now",
+            "button_link_1": "shopify://products/dr-awish-sunscreen-invisible-spf-30",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "buttons_KMw39C"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Dr._Awish_1425_x_1425_px.jpg",
+        "image_2": "shopify://shop_images/Dr._Awish_1425_x_1425_px_1225_x_1225_px_1.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "large",
+        "image_behavior": "none",
+        "desktop_content_position": "bottom-right",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "scheme-5",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "multicolumn_46rN9r": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_wQ8tcL": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Apr_16_2025_12_45_26_PM.png",
+            "title": "",
+            "text": "<p><strong>Dr. Awish Glow Care Combo – Glutathione Face Wash & SPF 50 Moisturizer Sunscreen for Daily Radiance</strong></p><p><br/></p>",
+            "link_label": "Shop Now",
+            "link": "shopify://products/dr-awish-glow-care-combo-glutathione-face-wash-sunscreen-lotion-50-pa-face-moisturizer-cica-ceramide-for-daily-radiance"
+          }
+        },
+        "column_Pq36zH": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Apr_16_2025_01_19_37_PM.png",
+            "title": "",
+            "text": "<p>Dr. Awish Daily Essentials Kit – Face Brightening Wash, Refreshing Body Wash & Lightweight Sunscreen</p>",
+            "link_label": "Shop Now",
+            "link": "shopify://products/dr-awish-daily-essentials-kit-glutathione-face-wash-face-brightening-wash-refreshing-body-wash-sunscreen-invisible-spf-30-lightweight-sunscreen"
+          }
+        },
+        "column_3Ft6MD": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Apr_16_2025_01_27_17_PM.png",
+            "title": "",
+            "text": "<p>Dr. Awish Ketowish Anti-Dandruff & Keratin Smoothening Shampoo Complete Hair Rescue Combo </p>",
+            "link_label": "Shop Now",
+            "link": "shopify://products/dr-awish-ketowish-anti-dandruff-keratin-smoothening-shampoo-complete-hair-rescue-combo"
+          }
+        }
+      },
+      "block_order": [
+        "column_wQ8tcL",
+        "column_Pq36zH",
+        "column_3Ft6MD"
+      ],
+      "settings": {
+        "title": "Best Offer",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "design_pack_about_with_photo_frame_free_gV9xC8": {
+      "type": "design_pack_-_about_with_photo_frame-free",
+      "blocks": {
+        "vertical_text_whLKMT": {
+          "type": "vertical_text",
+          "settings": {
+            "text": "About us",
+            "override_theme_font": false,
+            "signature_font": "pinyon_script_n4"
+          }
+        },
+        "heading_aKe3nQ": {
+          "type": "heading",
+          "settings": {
+            "title": "Glad to meet you!",
+            "heading_level": "h2"
+          }
+        },
+        "text_bNMPQ6": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>\"At Dr. AWISH, we are committed to revolutionizing skin care by merging medical expertise with innovative formulations. Our mission is to empower you with products that not only enhance your natural beauty but also protect and nourish your skin.\"</strong></p>"
+          }
+        },
+        "buttons_knmfL6": {
+          "type": "buttons",
+          "settings": {
+            "button_radius": 0,
+            "button_label_primary": "",
+            "link_primary": "",
+            "button_label_color_primary": "#121212",
+            "button_background_color_primary": "rgba(0,0,0,0)",
+            "button_label_secondary": "",
+            "link_secondary": "",
+            "button_label_color_secondary": "#ffffff",
+            "button_background_color_secondary": "#121212"
+          }
+        }
+      },
+      "block_order": [
+        "vertical_text_whLKMT",
+        "heading_aKe3nQ",
+        "text_bNMPQ6",
+        "buttons_knmfL6"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/vgfgf.jpg",
+        "image_crop": "1:1",
+        "image_position": "left",
+        "angle": 0,
+        "text_alignment": "left",
+        "text_size": 100,
+        "text_position": "left center",
+        "text_color": "#000000",
+        "signature_color": "#f4f2f2",
+        "border_color": "#ffffff",
+        "background_color": "",
+        "animation": "none",
+        "base_width": 80,
+        "max_width": "",
+        "inner_padding": 40,
+        "outer_margin": 0,
+        "custom_css": "",
+        "mobile_custom_css": "",
+        "anchor_id": "",
+        "override_theme_font": false,
+        "heading_font": "serif",
+        "main_font": "system_ui_n4"
+      }
+    },
+    "collapsible_content_apCHXE": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_kHaMmM": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How often should I apply sunscreen?",
+            "icon": "check_mark",
+            "row_content": "<p>Apply sunscreen every 2–3 hours if you're outdoors, and once in the morning if you're mostly indoors.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_3Qebht": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is this face wash suitable for daily use?",
+            "icon": "check_mark",
+            "row_content": "<p>Yes, it's gentle enough for daily use, both morning and night.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_qxiWUp": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is this shampoo safe for colored or chemically treated hair?",
+            "icon": "check_mark",
+            "row_content": "<p>Yes, it’s sulfate-free and safe for colored and treated hair.</p><p></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_cncnAL": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What does this face serum do?",
+            "icon": "check_mark",
+            "row_content": "<p>Our face serum targets multiple skin concerns like dullness, pigmentation, fine lines, and uneven texture, leaving your skin smooth, radiant, and healthy.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_kHaMmM",
+        "collapsible_row_3Qebht",
+        "collapsible_row_qxiWUp",
+        "collapsible_row_cncnAL"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "FAQ",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "174487648822025de0": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "multicolumn_wj8CCp": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_BU9kVA": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Tanushvi_Mehta.jpg",
+            "title": "⭐️⭐️⭐️⭐️⭐️",
+            "text": "<p>This sunscreen lotion 50+ PA+++ is fantastic! It keeps my skin safe from the sun while feeling lightweight and invisible. Highly recommend it!<br/></p><p></p><h5></h5>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_bCKPDV": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ShivaaniMishra.png",
+            "title": "⭐️⭐️⭐️⭐️⭐️",
+            "text": "<p>Dr. Awish Glutathione Face Wash has been a game-changer for my skincare routine! It brightens my complexion and reduces dark spots, leaving my skin looking flawless and radiant.<br/></p><p></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_aPMQGR": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Shweta_Sharma.jpg",
+            "title": "⭐️⭐️⭐️⭐️⭐️",
+            "text": "<p>Dr. Awish Body Wash has transformed my skin! It leaves me feeling fresh, clean, and radiant every day. The gentle formula is perfect for daily use, providing deep cleansing without drying out my skin.\"<br/></p><p></p><h5></h5>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_BU9kVA",
+        "column_bCKPDV",
+        "column_aPMQGR"
+      ],
+      "settings": {
+        "title": "<strong>Over 2,000 Happy reviews</strong>",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_DMjPzK": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_Hfd8kg": {
+          "type": "heading",
+          "settings": {
+            "heading": "",
+            "heading_size": "h1"
+          }
+        },
+        "text_BqYw6g": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Hfd8kg",
+        "text_BqYw6g"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Trust_banner.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "design_pack_about_with_photo_frame_free_bLd9dx": {
+      "type": "design_pack_-_about_with_photo_frame-free",
+      "blocks": {
+        "vertical_text_mdFpGf": {
+          "type": "vertical_text",
+          "settings": {
+            "text": "About us",
+            "override_theme_font": false,
+            "signature_font": "pinyon_script_n4"
+          }
+        },
+        "heading_JXQr8t": {
+          "type": "heading",
+          "settings": {
+            "title": "Our Story",
+            "heading_level": "h2"
+          }
+        },
+        "text_mJgKyQ": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Radiance Reimagined: The Dr. AWISH Story of Integrity and Innovation in Skincare</h2><p>In a world overwhelmed by quick fixes and cosmetic promises, one dermatologist, Dr. AWISH, dreamed of something different—a skincare line where integrity met innovation, and where every product delivered on its promise. This dream laid the foundation for Dr. AWISH, a brand that began as a small idea in a dermatologist's office and grew into a beacon of hope for everyone seeking honest, effective skin care.</p><p></p><p></p><p></p><p></p><p><em>Driven by the conviction that good skin is a blend of science and sincerity, Dr. AWISH collaborated with fellow dermatologists and researchers to create a line of products grounded in medical expertise and backed by rigorous scientific research. Each formula, from rejuvenating serums to nourishing creams, is a testament to our commitment to quality and safety, ensuring that beauty is always a result of health.But the vision didn’t stop at the products. Dr. AWISH adopted sustainable practices and pledged against animal testing, proving that a business can flourish while respecting the planet and all its inhabitants.Today, Dr. AWISH is more than a skincare brand—it’s a movement. A movement towards transparency, education, and empowerment in skincare. Every product we craft is a step towards changing the world, one radiant smile at a time.Join us, and be part of a story where every chapter is about making a difference—both on your skin and in the world.</em></p>"
+          }
+        },
+        "buttons_m63G9Y": {
+          "type": "buttons",
+          "settings": {
+            "button_radius": 0,
+            "button_label_primary": "",
+            "link_primary": "",
+            "button_label_color_primary": "#121212",
+            "button_background_color_primary": "rgba(0,0,0,0)",
+            "button_label_secondary": "",
+            "link_secondary": "",
+            "button_label_color_secondary": "#ffffff",
+            "button_background_color_secondary": "#121212"
+          }
+        }
+      },
+      "block_order": [
+        "vertical_text_mdFpGf",
+        "heading_JXQr8t",
+        "text_mJgKyQ",
+        "buttons_m63G9Y"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/ChatGPT_Image_May_6_2025_07_21_05_PM.png",
+        "image_crop": "none",
+        "image_position": "left",
+        "angle": 0,
+        "text_alignment": "left",
+        "text_size": 100,
+        "text_position": "left center",
+        "text_color": "#000000",
+        "signature_color": "#f4f2f2",
+        "border_color": "#ffffff",
+        "background_color": "",
+        "animation": "none",
+        "base_width": 80,
+        "max_width": "",
+        "inner_padding": 40,
+        "outer_margin": 0,
+        "custom_css": "",
+        "mobile_custom_css": "",
+        "anchor_id": "",
+        "override_theme_font": false,
+        "heading_font": "serif",
+        "main_font": "system_ui_n4"
+      }
+    },
+    "175336219031dd8803": {
+      "type": "apps",
+      "blocks": {
+        "testimonials_master_testimonial_MPW8Pi": {
+          "type": "shopify://apps/testimonials-master/blocks/testimonial/be4869c4-ba39-4c3b-b703-8e75dbe5b018",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "testimonials_master_testimonial_MPW8Pi"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "17533618616e82fe52",
+    "quick_navigation_MqA3c9",
+    "collection_circle_cWMrPr",
+    "fullwidth_banner_VwKFdV",
+    "featured-collection-0",
+    "featured_product_EeaApU",
+    "1744632421e2db64cf",
+    "featured_collection_b6H3ig",
+    "174410648680a38184",
+    "image_banner_gkmrHq",
+    "multicolumn_46rN9r",
+    "design_pack_about_with_photo_frame_free_gV9xC8",
+    "collapsible_content_apCHXE",
+    "174487648822025de0",
+    "multicolumn_wj8CCp",
+    "image_banner_DMjPzK",
+    "design_pack_about_with_photo_frame_free_bLd9dx",
+    "175336219031dd8803"
+  ]
+}

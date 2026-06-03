@@ -1,0 +1,125 @@
+<div class="explore-heading">
+  <h2>Our Bestsellers</h2>
+  <p>Discover our most loved products</p>
+</div>
+
+{% assign explore_collection = section.settings.collection %}
+
+{% if explore_collection != blank %}
+
+<div class="product-grid">
+
+  {% for product in explore_collection.products limit: 6 %}
+
+    <div class="product-card">
+
+  <div class="product-image">
+  {{ product.featured_image | img_url: '500x500' }}
+</div>
+
+  <span class="badge">
+    Trending
+  </span>
+
+  <h3>{{ product.title }}</h3>
+
+  <div class="price">
+    {{ product.price | money }}
+  </div>
+
+  <button type="button">
+    Add to Cart
+  </button>
+
+</div>
+
+  {% endfor %}
+
+</div>
+
+{% else %}
+
+<p>No products found in the "bestsellers" collection.</p>
+
+{% endif %}
+
+<a href="/collections/all" class="view-all-btn">
+  View all products →
+</a>
+
+<div class="sale-banner">
+  <h2>Awish Sale</h2>
+  <p>Special skincare offers</p>
+</div>
+
+<style>
+
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+
+.product-card{
+  background:#fff;
+  border-radius:12px;
+  overflow:hidden;
+  padding:10px;
+  box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.product-image img{
+  width:100%;
+  display:block;
+  border-radius:10px;
+}
+
+.badge{
+  display:inline-block;
+  background:#ff5b5b;
+  color:white;
+  padding:4px 8px;
+  border-radius:4px;
+  font-size:12px;
+  margin-top:8px;
+}
+
+.product-card h3{
+  font-size:14px;
+  margin:8px 0;
+}
+
+.price{
+  font-weight:700;
+  margin-bottom:8px;
+}
+
+.product-card button{
+  width:100%;
+  background:#157a6e;
+  color:white;
+  border:none;
+  padding:10px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+</style>
+
+{% schema %}
+{
+  "name": "Explore Home",
+  "settings": [
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Select Collection"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Explore Home"
+    }
+  ]
+}
+{% endschema %}
